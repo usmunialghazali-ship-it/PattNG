@@ -178,9 +178,6 @@ jobs:
         java-version: '21'
     - name: Build APK
       run: |
-      
-        mkdir -p ~/.android
-        keytool -genkey -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey -keypass android -dname "CN=Debug"
         cd ${{ github.workspace }}/V2rayNG
         echo "sdk.dir=${ANDROID_HOME}" > local.properties
         chmod 755 gradlew
